@@ -1,0 +1,8 @@
+﻿.next/dev/types/app/api/credits/balance/route.ts(2,24): error TS2307: Cannot find module '../../../../../../../src/app/api/credits/balance/route.js' or its corresponding type declarations.
+.next/dev/types/app/api/credits/balance/route.ts(7,29): error TS2307: Cannot find module '../../../../../../../src/app/api/credits/balance/route.js' or its corresponding type declarations.
+.next/types/app/api/v1/compress/route.ts(2,24): error TS2307: Cannot find module '../../../../../../src/app/api/v1/compress/route.js' or its corresponding type declarations.
+.next/types/app/api/v1/compress/route.ts(7,29): error TS2307: Cannot find module '../../../../../../src/app/api/v1/compress/route.js' or its corresponding type declarations.
+.next/types/validator.ts(296,39): error TS2307: Cannot find module '../../src/app/api/v1/compress/route.js' or its corresponding type declarations.
+src/app/layout.tsx(6,20): error TS2307: Cannot find module '@/components/user/Footer' or its corresponding type declarations.
+src/lib/credits.ts(2,29): error TS2307: Cannot find module '@/models/User' or its corresponding type declarations.
+src/lib/credits.ts(7,50): error TS2307: Cannot find module '@/lib/auth' or its corresponding type declarations.
